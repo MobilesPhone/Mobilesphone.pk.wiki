@@ -11,7 +11,7 @@ It was believed the young about to give up the personal computer in favor of the
 
 ### PURCHASE AFTER FINGER
 
-Still marginal, the "Touch mobile commerce", or the purchase of a mobile device using a fingerprint or a simplified process to increase by 150% to reach one million users in Canada. Many customers find laborious completion of online shopping on a mobile device - which means that 80% do not complete the process. The solution: "Smart [Smart phones](http://mobilesphone.pk/) are becoming safer, says Iamello. What the customer wants is to close the transaction by one touch. "The report cites the example of a trader who has succeeded in shortening the payment process from 103 to 17 seconds, thanks to the mobile touch payment.
+Still marginal, the "Touch mobile commerce", or the purchase of a mobile device using a fingerprint or a simplified process to increase by 150% to reach one million users in Canada. Many customers find laborious completion of online shopping on a mobile device - which means that 80% do not complete the process. The solution: "Smart [Mobiles phone](http://mobilesphone.pk/) are becoming safer, says Iamello. What the customer wants is to close the transaction by one touch. "The report cites the example of a trader who has succeeded in shortening the payment process from 103 to 17 seconds, thanks to the mobile touch payment.
 
 VIRTUAL REALITY IN STORE
 
